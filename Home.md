@@ -2,16 +2,12 @@ Welcome to the couchdbjs wiki!
 
 [![NPM](https://nodei.co/npm/couchdbjs.png?downloads=true&downloadRank=true&stars=true)](https://nodei.co/npm/couchdbjs/)
 
-### Index
+Couchdbjs version : v1.0.1
 
-+ [Install]()
-+ [Create a couchdbjs object]()
-+ [Generate a new uuid]()
-+ [Create a new database]()
-+ [Delete a database]()
-+ [List all documents in a database]()
-+ [Create a new document]()
-+ [Get document]()
-+ [Update a document]()
-+ [Delete a document]()
-+ [Attach files to a document]()
+Couchdbjs is a node client for couchdb.
+
+For couchdb tutorial visit <http://docs.couchdb.org/en/1.6.1/>
+
+The wiki will be updated soon.
+
+For more details on how to use couchdbjs visit <https://www.prateekkumarweb.in/couchdbjs/>
