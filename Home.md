@@ -10,4 +10,4 @@ For couchdb tutorial visit <http://docs.couchdb.org/en/1.6.1/>
 
 The wiki will be updated soon.
 
-For more details on how to use couchdbjs visit <https://www.prateekkumarweb.in/couchdbjs/>
+For more details on how to use couchdbjs visit <https://www.prateekkumar.in/couchdbjs/>
