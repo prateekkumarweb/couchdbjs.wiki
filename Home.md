@@ -2,7 +2,7 @@ Welcome to the couchdbjs wiki!
 
 [![NPM](https://nodei.co/npm/couchdbjs.png?downloads=true&downloadRank=true&stars=true)](https://nodei.co/npm/couchdbjs/)
 
-Couchdbjs version : v1.1.0
+Couchdbjs version : v1.1.1
 
 Couchdbjs is a node client for couchdb.
 
